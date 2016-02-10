@@ -34,13 +34,16 @@ Prototyping mongodb
 Prototyping javascript/CSS3/HTML5       
 Prototyping Animation: FreshPaint paired with Animator    
 First Level Game Puzzle Prototype      
-Word Database/CSV Files      
+Word Database/CSV Files    
+MongoDB & Node working together      
 
 
 **Sprint 4  - Ends with R1 - Feb 23, 2016**
 
 Second Level Game Puzzle Prototype     
-R1 Goals: MongoDB & Node working together      
+R1 Goals:    
+Interface, save for stories, completed    
+Working system for displaying two different types on puzzles: word descramble, multiple choice scramble    
 Basic game animations         
 Decision on AWS deployment       
 
