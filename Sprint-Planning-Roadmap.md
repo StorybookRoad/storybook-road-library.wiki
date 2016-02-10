@@ -44,6 +44,7 @@ Second Level Game Puzzle Prototype
 R1 Goals:    
 Interface, save for stories, completed    
 Working system for displaying two different types on puzzles: word descramble, multiple choice scramble    
+Games connected to users
 Basic game animations         
 Decision on AWS deployment       
 
