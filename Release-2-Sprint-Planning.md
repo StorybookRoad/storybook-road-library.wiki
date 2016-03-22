@@ -1,13 +1,13 @@
 ##**Sprint Planning Roadmap for Release 2**
 
 The ultimate goals of the Sprints for Release 2 include:    
--migrate away from sockets to jade    
--game menu     
--animations     
--stories:    
---beginning    
---middles    
---ending    
+- migrate away from sockets to jade    
+- game menu     
+- animations     
+- stories:    
+    - beginning    
+    - middles    
+    - ending    
 
 
 **Sprint 6 - Ends March 28, 2016**    
