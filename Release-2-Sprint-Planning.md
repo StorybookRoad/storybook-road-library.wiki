@@ -17,7 +17,7 @@ Steven:   CSS for user story page, finishing puzzle three and creating puzzle 4,
 Mac: Art for animations, partner with Jameson to ensure efficient use of time    
 Jameson: Story Construction:dynamic beginnings, dynamic stand alone middles, dynamic endings    
 
-DATA WE NEED FOR RELEASE 2:
+**DATA WE NEED FOR RELEASE 2:**
 - 2 themes: fairy tales, science
 - words lists: character, supporting, adjective, place
     - 2 word in each list, 1 list for each theme - 16 words total
@@ -33,4 +33,4 @@ DATA WE NEED FOR RELEASE 2:
          
 **Sprint 8 - Ends April 25, 2016**     
      
-**RELEASE 3 - April 26, 2016     
+**RELEASE 3 - April 26, 2016**    
