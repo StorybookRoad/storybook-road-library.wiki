@@ -25,6 +25,8 @@ Jameson: Story Construction:dynamic beginnings, dynamic stand alone middles, dyn
     - 1 list for each theme (2), 5 tiers of difficulty for each list, 2 words per difficulty - 20 words total
 - phrases:
     - beginning, middle, end for each theme - 6 phrases
+- templates:
+    - 1 for each theme-difficulty combo: 10
     
 **RELEASE 2 - March 29, 2016**    
     
