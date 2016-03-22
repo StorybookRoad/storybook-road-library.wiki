@@ -16,6 +16,15 @@ Jeremy: Login, user framework migration from sockets to jade, begin teacher and 
 Steven:   CSS for user story page, finishing puzzle three and creating puzzle 4, migrate puzzles to MBC    
 Mac: Art for animations, partner with Jameson to ensure efficient use of time    
 Jameson: Story Construction:dynamic beginnings, dynamic stand alone middles, dynamic endings    
+
+DATA WE NEED FOR RELEASE 2:
+- 2 themes: fairy tales, science
+- words lists: character, supporting, adjective, place
+    - 2 word in each list, 1 list for each theme - 16 words total
+- answer (object) lists:
+    - 1 list for each theme (2), 5 tiers of difficulty for each list, 2 words per difficulty - 20 words total
+- phrases:
+    - beginning, middle, end for each theme - 6 phrases
     
 **RELEASE 2 - March 29, 2016**    
     
