@@ -1,8 +1,8 @@
-All lower case    
-Underscore spaces    
-Avoid using "the"    
-Save as .PNG or .GIF
-Imagery should be backgroundless or vectored    
+* All lower case    
+* Underscore spaces    
+* Avoid using "the"    
+* Save as .PNG or .GIF
+* Imagery should be backgroundless or vectored    
     
 **Examples**:    
 Princess Pollyanna ---> princess_pollyanna.PNG    
