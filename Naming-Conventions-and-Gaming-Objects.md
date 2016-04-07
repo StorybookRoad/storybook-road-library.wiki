@@ -4,6 +4,8 @@ Avoid using "the"
 Save as .PNG or .GIF
 Imagery should be backgroundless or vectored    
     
-Example: Princess Pollyanna ---> princess_pollyanna.PNG    
+**Examples**:    
+Princess Pollyanna ---> princess_pollyanna.PNG    
+the Grand Anthill ---> grand_anthill.png
     
     
