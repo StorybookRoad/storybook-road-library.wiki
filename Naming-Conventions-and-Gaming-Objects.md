@@ -5,7 +5,7 @@
 * Imagery should be backgroundless or vectored    
     
 **Examples**:    
-Princess Pollyanna ---> princess_pollyanna.PNG    
+Princess Pollyanna ---> princess_pollyanna.png    
 the Grand Anthill ---> grand_anthill.png
     
     
